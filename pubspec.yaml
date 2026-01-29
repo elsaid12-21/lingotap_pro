@@ -1,0 +1,36 @@
+name: lingotap_pro
+description: A complete Flutter app for language learning (vocabulary + pronunciation)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  audioplayers: ^5.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/audio/
+    - assets/images/animals/
+    - assets/images/food/
+    - assets/images/colors/
+    - assets/images/phrases/
+    - assets/audio/animals/
+    - assets/audio/food/
+    - assets/audio/colors/
+    - assets/audio/phrases/
+
